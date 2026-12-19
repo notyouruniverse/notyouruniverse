@@ -3,7 +3,7 @@
 Education: Computer Science & Engineering - AI & Data Science
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=38BDF8&width=500&lines=Data+Science+Student;Aspiring+Data+Engineer;Building+%7C+Learning+%7C+Exploring" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=38BDF8&width=500&lines=Data+Science+Student;Aspiring+AI-Data+Engineer;Building+%7C+Learning+%7C+Exploring" />
 </p>
 
 
@@ -29,7 +29,7 @@ Role: University Student
 Interests:
   - Data Engineering
   - Data Management
-  - Data Science
+  - AI/LLM Engineering
 Currently: Learning and building projects
 Goal: Building scalable technology solutions
 ```
