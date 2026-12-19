@@ -41,7 +41,7 @@ Goal: Building scalable technology solutions
 **LANGUAGES**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust" />
+  <img src="https://skillicons.dev/icons?i=python,rust,c" />
 </p>
 
 **DATABASES & TOOLS**
