@@ -53,7 +53,7 @@ Goal: Building scalable technology solutions
 **EXPLORING NEXT**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,kafka,pytorch,azure,dbt" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,kafka,pytorch,azure,spark" />
 </p>
 
 ---
