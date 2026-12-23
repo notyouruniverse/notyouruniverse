@@ -47,7 +47,7 @@ Goal: Building scalable technology solutions
 **DATABASES & TOOLS**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,cursor" />
 </p>
 
 **EXPLORING NEXT**
