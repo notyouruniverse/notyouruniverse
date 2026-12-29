@@ -83,7 +83,7 @@ Goal: Building scalable technology solutions
 
 | Project | Description | Tech |
 |:--|:--|:--|
-| CRUD Functions | Python-SQL Integration | Python, SQL |
+| CRUD Functions Backend | Python-SQL Integration | Python, SQL |
 
 ---
 
