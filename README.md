@@ -47,13 +47,13 @@ Goal: Building scalable technology solutions
 **DATABASES & TOOLS**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,cursor" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" />
 </p>
 
 **EXPLORING NEXT**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,bash,kafka,pytorch,azure,spark" />
+  <img src="https://skillicons.dev/icons?i=docker,linux,bash,kafka,pytorch,azure" />
 </p>
 
 ---
