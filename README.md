@@ -83,7 +83,7 @@ Goal: Building scalable technology solutions
 
 | Project | Description | Tech | Stack | 
 |:--|:--|:--| :--|
-| Raw CRUD Functions Backend | A simple simple menu driven program that uses Python to connect to SQLite3 database, great as a backend. | Python-SQL Integration | Python, SQLite3 |
+| Raw CRUD Functions Backend | A simple menu driven program that uses Python to connect to SQLite3 database, great as a backend. | Python-SQL Integration | Python, SQLite3 |
 | TheProjectRail | Indian Railways app with train boards, fares, rush-hour charts and a local AI chatbot. | Data Ingestion to offline LLM via API & Pipeline | Python, Streamlit, MCP, Ollama, PostgreSQL |
 
 ---
