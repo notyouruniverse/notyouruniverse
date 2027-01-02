@@ -81,10 +81,10 @@ Goal: Building scalable technology solutions
 
 ## 05 / FEATURED PROJECTS
 
-| Project | Description | Tech |
+| Project | Description | Tech | Stack | 
 |:--|:--|:--|
-| Raw CRUD Functions Backend | Python-SQL Integration | Python, SQLite3 |
-| TheProjectRail | Data Ingestion to offline LLM via API & Pipeline | Python, API, Ollama, PostgreSQL |
+| Raw CRUD Functions Backend | A simple simple menu driven program that uses Python to connect to SQLite3 database, great for a backend | Python-SQL Integration | Python, SQLite3 |
+| TheProjectRail | Indian Railways app with train boards, fares, rush-hour charts and a local AI chatbot | Data Ingestion to offline LLM via API & Pipeline | Python, Streamlit, MCP, Ollama, PostgreSQL |
 
 ---
 
