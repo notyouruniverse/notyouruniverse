@@ -83,7 +83,7 @@ Goal: Building scalable technology solutions
 
 | Project | Description | Tech |
 |:--|:--|:--|
-| CRUD Functions Backend | Python-SQL Integration | Python, SQL |
+| Raw CRUD Functions Backend | Python-SQL Integration | Python, SQLite3 |
 | TheProjectRail | Data Ingestion to offline LLM via API & Pipeline | Python, API, Ollama, PostgreSQL |
 
 ---
